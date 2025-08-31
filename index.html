@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Anniversary</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* Music Button Styling */
+    .music-controls {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .music-controls button {
+      background: #ffb6c1;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 25px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .music-controls button:hover {
+      background: #ff8da1;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">❤️ Our Love Story ❤️</div>
+      <ul class="nav-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#journey">Our Journey</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#note">Love Note</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>4 Years of Love</h1>
+      <p>Since 2022, every day with you has been a beautiful memory 💕</p>
+      <a href="#journey" class="btn">Explore Our Journey</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Four years ago, we began a journey filled with love, laughter, and unforgettable memories. 
+      This website is a little gift to celebrate the special bond we share 💖
+    </p>
+  </section>
+
+  <!-- Journey / Timeline -->
+  <section id="journey" class="journey">
+    <h2>Our Journey Together</h2>
+    <div class="timeline">
+      <div class="card">
+        <img src="year1.jpg" alt="Year 1">
+        <p><strong>2022</strong> — The beginning of us 🌸</p>
+      </div>
+      <div class="card">
+        <img src="year2.jpg" alt="Year 2">
+        <p><strong>2023</strong> — Growing closer through everything ✨</p>
+      </div>
+      <div class="card">
+        <img src="year3.jpg" alt="Year 3">
+        <p><strong>2024</strong> — Adventures & endless love 🌍</p>
+      </div>
+      <div class="card">
+        <img src="year4.jpg" alt="Year 4">
+        <p><strong>2025</strong> — Stronger than ever ❤️</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery">
+    <h2>Memories</h2>
+    <div class="gallery-grid">
+      <img src="pic1.jpg" alt="Memory 1">
+      <img src="pic2.jpg" alt="Memory 2">
+      <img src="pic3.jpg" alt="Memory 3">
+      <img src="pic4.jpg" alt="Memory 4">
+    </div>
+  </section>
+
+  <!-- Love Note -->
+  <section id="note" class="note">
+    <h2>A Love Note</h2>
+    <div class="note-box">
+      <p>
+        My love, these four years have been the most beautiful part of my life.  
+        Thank you for being my partner, my happiness, and my forever.  
+        Here’s to us, for today and always 💍
+      </p>
+    </div>
+  </section>
+
+  <!-- Music Player -->
+  <section class="music-controls">
+    <audio id="bg-music" loop>
+      <source src="anniversary.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <button onclick="document.getElementById('bg-music').play()">🎶 Play Music</button>
+    <button onclick="document.getElementById('bg-music').pause()">⏸ Pause</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with ❤️ for our 4th Anniversary</p>
+  </footer>
+</body>
+</html>
